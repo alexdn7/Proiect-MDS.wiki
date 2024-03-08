@@ -2,17 +2,34 @@
 
  | Epic |                  Story                            | Task |
  |-----:|:-------------------------------------------------:|:-----|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
- |      | As a, I want to                                   |------|
+ | Authentication system | As an User, I want to an account on this website. |------|
+ | User functionalities | As an User, to have the possibility to update my account information. |------|
+ | Ticket functionalities | As a Tester, I want to create a ticket. |------|
+ | Ticket functionalities | As a Tester, I want to update my ticket. |------|
+ | Ticket functionalities | As a Developer, I want the tickets on which I'm assigned to. |------|
+ | Ticket functionalities | As a Developer I want to modify the status of the ticket on that I'm assigned.|------|
+ | User functionalities | As an Admin, I want to remove an User. |------|
+ | User functionalities | As an Admin, I want to change someone's role. |------|
+ | Ticket functionalities | As an Admin, I want to manage tickets and update them. |------|
+ | Project functionalities| As a Manager, I want to add my project on website. |------|
+ | Project functionalities| As a Manager, I want to update members list on of my project. |------|
 
  # User stories grouped by Epic
+  ### Authentication System
+1. As an User, I want to an account on this website.
+
+ ### Ticket functionalities
+1. As a Tester, I want to create a ticket.
+2. As a Tester, I want to update my ticket.
+3. As a Developer, I want the tickets on which I'm assigned to.
+4. As a Developer I want to modify the status of the ticket on that I'm assigned.
+5. As an Admin, I want to manage tickets and update them.
+
+### User functionalities
+1. As an User, to have the possibility to update my account information.
+2. As an Admin, I want to remove an User.
+3. As an Admin, I want to change someone's role.
+
+### Project functionalities
+1. As a Manager, I want to add my project on website.
+2. As a Manager, I want to update members list on of my project.
