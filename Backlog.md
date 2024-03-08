@@ -3,8 +3,8 @@
  | Epic |                  Story                            | Task |
  |-----:|:-------------------------------------------------:|:---------|
  | Authentication system | As an User, I want to an account on this website. | [User authentication](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55796817)|
- | User functionalities | As an User, to have the possibility to update my account information. |------|
- | Ticket functionalities | As a Tester, I want to create a ticket. |------|
+ | User functionalities | As an User, to have the possibility to update my account information. |[Update account](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55797529)|
+ | Ticket functionalities | As a Tester, I want to create a ticket. | [Ticket creation](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55797932)|
  | Ticket functionalities | As a Tester, I want to update my ticket. |------|
  | Ticket functionalities | As a Developer, I want the tickets on which I'm assigned to. |------|
  | Ticket functionalities | As a Developer I want to modify the status of the ticket on that I'm assigned.|------|
