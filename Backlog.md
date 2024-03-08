@@ -1,7 +1,7 @@
  # Core Backlog
 
  | Epic |                  Story                            | Task |
- |-----:|:-------------------------------------------------:|:-----|
+ |-----:|:-------------------------------------------------:|:---------|
  | Authentication system | As an User, I want to an account on this website. | [User authentication](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55796817)|
  | User functionalities | As an User, to have the possibility to update my account information. |------|
  | Ticket functionalities | As a Tester, I want to create a ticket. |------|
