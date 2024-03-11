@@ -9,10 +9,10 @@
  | Ticket functionalities | As a Developer, I want the tickets on which I'm assigned to. |[View ticket](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55830925)|
  | Ticket functionalities | As a Developer I want to modify the status of the ticket on that I'm assigned.|[Change ticket status](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55831638)|
  | User functionalities | As an Admin, I want to remove an User. |[User removal](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=55832003)|
- | User functionalities | As an Admin, I want to change someone's role. |------|
- | Ticket functionalities | As an Admin, I want to manage tickets and update them. |------|
- | Project functionalities| As a Manager, I want to add my project on website. |------|
- | Project functionalities| As a Manager, I want to update members list on of my project. |------|
+ | User functionalities | As an Admin, I want to change someone's role. |[Change user role](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=56021331)|
+ | Ticket functionalities | As an Admin, I want to manage tickets and update them. |[Manage tickets](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=56021916)|
+ | Project functionalities| As a Manager, I want to add my project on website. |[Create project](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=56022167)|
+ | Project functionalities| As a Manager, I want to update members list on of my project. |[Update members list](https://github.com/users/alexdn7/projects/1/views/2?pane=issue&itemId=56022480)|
 
  # User stories grouped by Epic
   ### Authentication System
