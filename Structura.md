@@ -12,5 +12,40 @@
 * Pentru un ticket reținem titlu, descriere, prioritatea (enum: [LOW, HIGH, MEDIUM]),  cine l-a creat, când, cărui proiect îi aparține și cui îi este asignat. De asemenea, reținem și statusul acestuia (enum: [CREATED, IN_PROGRESS, SOLVED]), data ultimei modificări și cine a realizat-o.
 
 
+# Code standards & refactoring
+
+## Code standards
+
+Fiind o aplicație web, am respectat pe cât de mult posibil practicile din domeniu. Astfel, aceasta este împărțită în baza de date, partea de backend și cea de frontend. Pentru denumirea componentelor am folosit Pascal Case(fiecare cuvânt cu literă mare), iar pentru metode, funcții și variabile am folosit camel Case (primul cuvânt cu literă mică, celelalte cu literă mare.
+
+Exemple:
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/c7b9ce9e-81b9-49e5-869e-17789710ec51)
+ - Denumirea controllerului care este responsabil de acțiunile asupra utilizatorilor. După cum se poate vedea, denumirea acestuia constă în numele entității + sufixul "Controller". Am folosit această convenție atât în cadrul controllerelor, cât și în celelalte cazuri de grupări.
+
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/67ce3385-4f9a-4517-8f4a-97b92ae62728)
+- Metodă din cadrul TicketController care se ocupă de întoarcerea informațiilor despre un ticket. După cum se poate vedea, am respectat standardul de a începe cu tipul operației (create / get / update / delete) + denumirea entității + sufixul.
+
+
+## Refactoring
+
+Pentru partea de refactoring vreau să prezint următoarea situație din cadrul **RegisterComponent** unde, prin stilizarea fiecărui Input, s-a ajuns la prezența unui cod duplicat. 
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/70624733-9cee-46b7-b84f-ffabdd5dd5de)
+ 
+- Doar în poză se pot observa cu ușurință 2 elemente de tip Input care au aceleași proprietăți pentru width, borderRadius și height. Putem scăpa de acest cod duplicat prin creerea unei constante care să conțină aceste detalii și aplicarea ei în cadrul elementului.
+
+Rezolvare: 
+
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/33313f39-8656-4d01-afce-0e22d1bf07c2)
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/de461dba-d941-42c9-9b4f-11657dc7afee)
+
+
+Prin această refactorizare a fost redus codul duplicat (nu doar pentru aceste 2 elemente!) și s-a asigurat o mai bună gestionare a codului. Astfel, dacă cineva dorește să modifice stilul acestora, este suficient să-l modifice în cadrul constantei, fără să stea să mai stilizeze fiecare element în parte.
+
+
 
 
