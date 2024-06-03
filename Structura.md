@@ -1,6 +1,6 @@
 # Diagrame 
 
-## Diagrama relațională (ERD)
+## Diagrama bazei de date
 
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/60844292-7c89-4bb1-92d0-6d8f836fb02b)
 
@@ -45,6 +45,21 @@ Rezolvare:
 
 
 Prin această refactorizare a fost redus codul duplicat (nu doar pentru aceste 2 elemente!) și s-a asigurat o mai bună gestionare a codului. Astfel, dacă cineva dorește să modifice stilul acestora, este suficient să-l modifice în cadrul constantei, fără să stea să mai stilizeze fiecare element în parte.
+
+
+## Folosirea unui tool de AI care ajuta in timpul dezvoltarii software
+
+Am ales să-l folosesc pe ChatGPT. În primă fază, i-am cerut să-mi ofere exemple pentru utilizatori, proiecte și tickete. În poza de mai jos se regăsesc atât cererea mea cât și o parte din răspunsul lui.
+
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/618358f4-764f-4db8-bd6c-2b09daae24e4)
+
+
+Deoarece răspunsul de care aveam nevoie a fost unul prea lung, chatgpt s-a oprit după ce mi-a generat numele utilizatorilor, al proiectelor și a menționat pentru fiecare proiect care-i sunt membrii. Pentru a primi și exemple de tickete, i-am cerut asta explicit (poza de mai jos).
+
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/78ea54ae-ed91-48da-8fea-b5aa0c3983eb)
+
 
 
 
