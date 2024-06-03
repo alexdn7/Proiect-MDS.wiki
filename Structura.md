@@ -58,7 +58,7 @@ Am ales să-l folosesc pe ChatGPT. În primă fază, i-am cerut să-mi ofere exe
 Deoarece răspunsul de care aveam nevoie a fost unul prea lung, chatgpt s-a oprit după ce mi-a generat numele utilizatorilor, al proiectelor și a menționat pentru fiecare proiect care-i sunt membrii. Pentru a primi și exemple de tickete, i-am cerut asta explicit (poza de mai jos).
 
 
-![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/78ea54ae-ed91-48da-8fea-b5aa0c3983eb)
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/bfb4f020-f522-4030-8973-7e736729d10d)
 
 
 
