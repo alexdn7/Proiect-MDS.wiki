@@ -12,6 +12,24 @@
 * Pentru un ticket reținem titlu, descriere, prioritatea (enum: [LOW, HIGH, MEDIUM]),  cine l-a creat, când, cărui proiect îi aparține și cui îi este asignat. De asemenea, reținem și statusul acestuia (enum: [CREATED, IN_PROGRESS, SOLVED]), data ultimei modificări și cine a realizat-o.
 
 
+# Teste automate
+
+Pentru testarea metodelor din controller am scris teste folosind Jest și SuperTest.
+
+ 
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/d7a4e48c-07a1-42df-8376-b5406d83390f)
+
+
+După cum se poate observa și în imagine, am oferit testelor denumiri destul de clare și concrete, pentru a se înțelege ce se dorește să fie testat, cum și ce trebuie să primesc. 
+În cadrul aplicației majoritatea rutelor (excepție cele de login și register), necesită autentificare. Pentru a putea testa toate situațiile (nu doar cele în care nu sunt conectat și primesc unauthorized), a fost nevoie să simulez o autentificare și apoi să folosesc acel token în cadrul testelor. Pentru a fi sigur că există acest user, l-am creat special și diferit de ceilalți existenți și am reținut datele de test în .env.
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/d1011e71-345f-4186-bdec-b5b0bed814db)
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/ba66000c-50ba-42ab-a174-c3962ddd3d1f)
+
+
+Se poate observa cum la acest test, la cerere am adăugat și tokenul de access.
+
 # Code standards & refactoring
 
 ## Code standards
