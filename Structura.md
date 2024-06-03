@@ -47,7 +47,15 @@ Rezolvare:
 Prin această refactorizare a fost redus codul duplicat (nu doar pentru aceste 2 elemente!) și s-a asigurat o mai bună gestionare a codului. Astfel, dacă cineva dorește să modifice stilul acestora, este suficient să-l modifice în cadrul constantei, fără să stea să mai stilizeze fiecare element în parte.
 
 
-## Folosirea unui tool de AI care ajuta in timpul dezvoltarii software
+# Comentarii cod
+
+Pe parcursul dezvoltării am lăsat comentarii în cod. După cum se vede și în imagine, am explicat în cadrul comentariului de ce este necesară respectiva verificare:
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/9f514320-5fdb-4e36-b89a-407c82889897)
+
+
+
+
+# Folosirea unui tool de AI care ajuta in timpul dezvoltarii software
 
 Am ales să-l folosesc pe ChatGPT. În primă fază, i-am cerut să-mi ofere exemple pentru utilizatori, proiecte și tickete. În poza de mai jos se regăsesc atât cererea mea cât și o parte din răspunsul lui.
 
