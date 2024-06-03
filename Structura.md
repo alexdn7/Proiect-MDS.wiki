@@ -63,6 +63,9 @@ Pe parcursul dezvoltării am lăsat comentarii în cod. După cum se vede și î
 
 # Folosirea unui tool de AI care ajuta in timpul dezvoltarii software
 
+
+## 1. Generare continut folosind chatGPT
+
 Am ales să-l folosesc pe ChatGPT. În primă fază, i-am cerut să-mi ofere exemple pentru utilizatori, proiecte și tickete. În poza de mai jos se regăsesc atât cererea mea cât și o parte din răspunsul lui.
 
 
@@ -74,6 +77,16 @@ Deoarece răspunsul de care aveam nevoie a fost unul prea lung, chatgpt s-a opri
 
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/bfb4f020-f522-4030-8973-7e736729d10d)
 
+
+## 2. Rezolvare de bug folosind ChatGPT
+
+Ca în orice aplicație, pe parcursul dezvoltării apar buguri. În cadrul acesteia au apărut probleme pe partea de autentificare, deoarece stările nu sunt actualizate automat la conectare / înregistrare și pagina de start nu era cea dorită. (detalii aici: https://github.com/users/alexdn7/projects/1?pane=issue&itemId=65715640)
+
+Pentru rezolvare i-am cerut ajutorul lui ChatGPT, care a venit cu un răspuns chiar bun și care m-a ajutat să rezolv problema. (Mai jos o parte din răspunsul lui)
+
+
+
+![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/e0332b92-20c4-49eb-af38-4a3fe75f4bd8)
 
 
 
