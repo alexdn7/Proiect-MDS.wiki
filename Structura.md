@@ -18,7 +18,7 @@
 
 Fiind o aplicație web, am respectat pe cât de mult posibil practicile din domeniu. Astfel, aceasta este împărțită în baza de date, partea de backend și cea de frontend. Pentru denumirea componentelor am folosit Pascal Case(fiecare cuvânt cu literă mare), iar pentru metode, funcții și variabile am folosit camel Case (primul cuvânt cu literă mică, celelalte cu literă mare.
 
-Exemple:
+### Exemple:
 
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/c7b9ce9e-81b9-49e5-869e-17789710ec51)
  - Denumirea controllerului care este responsabil de acțiunile asupra utilizatorilor. După cum se poate vedea, denumirea acestuia constă în numele entității + sufixul "Controller". Am folosit această convenție atât în cadrul controllerelor, cât și în celelalte cazuri de grupări.
@@ -26,6 +26,9 @@ Exemple:
 
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/67ce3385-4f9a-4517-8f4a-97b92ae62728)
 - Metodă din cadrul TicketController care se ocupă de întoarcerea informațiilor despre un ticket. După cum se poate vedea, am respectat standardul de a începe cu tipul operației (create / get / update / delete) + denumirea entității + sufixul.
+
+
+
 
 
 ## Refactoring
@@ -36,7 +39,7 @@ Pentru partea de refactoring vreau să prezint următoarea situație din cadrul 
  
 - Doar în poză se pot observa cu ușurință 2 elemente de tip Input care au aceleași proprietăți pentru width, borderRadius și height. Putem scăpa de acest cod duplicat prin creerea unei constante care să conțină aceste detalii și aplicarea ei în cadrul elementului.
 
-Rezolvare: 
+### Rezolvare: 
 
 
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/33313f39-8656-4d01-afce-0e22d1bf07c2)
@@ -47,9 +50,12 @@ Rezolvare:
 Prin această refactorizare a fost redus codul duplicat (nu doar pentru aceste 2 elemente!) și s-a asigurat o mai bună gestionare a codului. Astfel, dacă cineva dorește să modifice stilul acestora, este suficient să-l modifice în cadrul constantei, fără să stea să mai stilizeze fiecare element în parte.
 
 
+
+
 # Comentarii cod
 
 Pe parcursul dezvoltării am lăsat comentarii în cod. După cum se vede și în imagine, am explicat în cadrul comentariului de ce este necesară respectiva verificare:
+
 ![image](https://github.com/alexdn7/Proiect-MDS/assets/51855097/9f514320-5fdb-4e36-b89a-407c82889897)
 
 
